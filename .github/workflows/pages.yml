@@ -25,6 +25,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Public boundary test
         run: python3 tests/public_boundary_check.py
+      - name: Three.js scene initialization regression test
+        run: python3 tests/showcase_scene_check.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
